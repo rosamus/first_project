@@ -1,4 +1,4 @@
-a=5
+a=4
 b=3
 c=a+b
 def get_a():
