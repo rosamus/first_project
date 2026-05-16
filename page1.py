@@ -7,3 +7,4 @@ def get_a():
 # s now in it's own file string1.py
 
 phrase = 'Hello World!'
+esarhp = '!dlroW olleH'
